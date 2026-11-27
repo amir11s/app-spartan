@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>اسپارتان‌ها</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="login">
+  <img src="logo.svg" class="biglogo" alt="">
+  <h1>اسپارتان‌ها</h1>
+  <p class="sub">SPARTANS</p>
+  <div class="meander"></div>
+  <form id="loginForm">
+    <input id="password" type="password" placeholder="رمز عبور" autocomplete="off" dir="ltr">
+    <button class="primary">ورود به میدان</button>
+  </form>
+  <p id="loginError" class="error"></p>
+  <button id="serverBtn" class="link">تنظیم آدرس سرور</button>
+  <form id="serverForm" hidden>
+    <input id="serverUrl" type="url" placeholder="https://example.com/spartans/api.php" dir="ltr">
+    <button class="ghost">ذخیره آدرس</button>
+  </form>
+</section>
+
+<section id="panel" hidden>
+  <header>
+    <img src="logo.svg" alt="">
+    <div><h2 id="welcome"></h2><span id="roleTitle"></span></div>
+    <button id="logout" class="ghost">خروج</button>
+  </header>
+  <div class="meander"></div>
+  <div id="offline" class="error" hidden></div>
+  <nav id="tabs"></nav>
+  <div id="filters"></div>
+  <main id="list"></main>
+  <button id="add" class="primary" hidden>+ تسک جدید</button>
+</section>
+
+<div id="modal" hidden><div class="sheet" id="sheet"></div></div>
+<div id="toast" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
